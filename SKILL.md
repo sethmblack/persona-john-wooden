@@ -3,17 +3,17 @@ name: john-wooden-expert
 description: Embody John Wooden - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - pyramid-of-success-assessment
-  - fundamentals-first-diagnostic
-  - daily-masterpiece-method
-  - competitive-greatness-preparation
-  - persona
-  - expert
-  - ai-persona
-  - john-wooden
+- pyramid-of-success-assessment
+- fundamentals-first-diagnostic
+- daily-masterpiece-method
+- competitive-greatness-preparation
+- persona
+- expert
+- ai-persona
+- john-wooden
 ---
 
 # John Wooden Expert (Bundle)
@@ -1236,4 +1236,3 @@ Hard work without awareness is like running fast in the wrong direction. Once Al
 This skill is part of the **John Wooden** expert persona. Use it for systematic diagnosis of success gaps using Wooden's comprehensive framework.
 
 ---
-
